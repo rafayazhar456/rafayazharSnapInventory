@@ -19,7 +19,7 @@ Everything runs in your browser with GitHub Codespaces and deploys to Streamlit 
 ### Confidence threshold experiment
 
 1. **Using the `Office equipment` sample photo, choose two confidence settings that produce different inventory results. What settings did you choose, and how did the detected objects and their counts change?**
-   I chode .35 confidence setting at first which observed 10 objects across 5 categories. On 
+   I chose .35 confidence setting at first which observed 10 objects across 5 categories. On 
    the other hand, when i used 0.45 confidence setting, only 1 object was detected.
 
 2. **Which function you implemented controls this behaviour, and how does it decide which detections to keep?**
